@@ -1,0 +1,12 @@
+[
+  { "id": "P01", "name": "Foxtail Millet 1 kg", "category": "Millets", "price": 120, "inStock": true, "image": "https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=600&q=80" },
+  { "id": "P02", "name": "Little Millet 1 kg", "category": "Millets", "price": 110, "inStock": true, "image": "https://images.unsplash.com/photo-1515543904379-3d757afe72e4?auto=format&fit=crop&w=600&q=80" },
+  { "id": "P03", "name": "Kodo Millet 1 kg", "category": "Millets", "price": 130, "inStock": false, "image": "https://images.unsplash.com/photo-1536304993881-ff6e9eefa2a6?auto=format&fit=crop&w=600&q=80" },
+  { "id": "P04", "name": "Cold-pressed Groundnut Oil 1 L", "category": "Oils", "price": 320, "inStock": true, "image": "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?auto=format&fit=crop&w=600&q=80" },
+  { "id": "P05", "name": "Cold-pressed Sesame Oil 1 L", "category": "Oils", "price": 450, "inStock": true, "image": "https://images.unsplash.com/photo-1471943311424-646960669fbc?auto=format&fit=crop&w=600&q=80" },
+  { "id": "P06", "name": "Coconut Oil 500 ml", "category": "Oils", "price": 210, "inStock": false, "image": "https://images.unsplash.com/photo-1590080875515-8a3a8dc5735e?auto=format&fit=crop&w=600&q=80" },
+  { "id": "P07", "name": "Turmeric Powder 200 g", "category": "Spices", "price": 90, "inStock": true, "image": "https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&w=600&q=80" },
+  { "id": "P08", "name": "Sambar Powder 200 g", "category": "Spices", "price": 85, "inStock": true, "image": "https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&w=600&q=80" },
+  { "id": "P09", "name": "Ragi Murukku 200 g", "category": "Snacks", "price": 70, "inStock": true, "image": "https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=600&q=80" },
+  { "id": "P10", "name": "Millet Laddu (pack of 6)", "category": "Snacks", "price": 150, "inStock": true, "image": "https://images.unsplash.com/photo-1668236543090-82eba5ee5976?auto=format&fit=crop&w=600&q=80" }
+]
